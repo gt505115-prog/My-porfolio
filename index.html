@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio cá nhân của Võ Lý Trường Giang - Sinh viên Công nghệ Thông tin tại UTH, định hướng AI Engineer." />
+  <title>Võ Lý Trường Giang | AI Engineer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="particleCanvas" aria-hidden="true"></canvas>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="logo" href="#home" aria-label="Về trang đầu">
+      <span class="logo-mark">&lt;G/&gt;</span>
+      <span>TRƯỜNG GIANG</span>
+    </a>
+
+    <button class="menu-toggle" aria-label="Mở menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav-links" aria-label="Điều hướng chính">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <button id="copyEmailBtn" class="nav-action" type="button">Copy Email</button>
+      <button id="vibeBtn" class="icon-btn" type="button" aria-label="Bật nhạc nền" title="Vibe mode">♫</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero section">
+      <div class="hero-content reveal">
+        <p class="eyebrow"><span class="status-dot"></span> TÌM KIẾM CƠ HỘI THỰC TẬP AI ENGINEER</p>
+        <h1>
+          Hello, I'm <span class="gradient-text">Trường Giang</span>.
+          <span id="typewriter" class="typewriter"></span>
+        </h1>
+        <p class="hero-description">
+          Sinh viên IT tại UTH, đang biến sự tò mò thành các dự án AI và từng dòng code thành giá trị thực tế.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#contact">Contact Me <span>↗</span></a>
+          <a class="btn secondary" href="#projects">Xem dự án <span>↓</span></a>
+          <!-- Hidden until CV PDF is ready:
+          <a class="btn secondary" href="cv-truong-giang.pdf" download>Download CV <span>↓</span></a>
+          -->
+        </div>
+        <div class="quick-stats">
+          <div><strong>UTH</strong><span>Sinh viên IT</span></div>
+          <div><strong>TP.HCM</strong><span>Khu vực</span></div>
+          <div><strong>AI Engineer</strong><span>Định hướng</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="portrait-card glass">
+          <div class="portrait-placeholder">
+            <img
+              src="assets/giang.jpg"
+              alt="Ảnh đại diện của Võ Lý Trường Giang"
+              width="928"
+              height="1644"
+              loading="eager"
+              fetchpriority="high"
+            />
+          </div>
+          <div class="portrait-meta">
+            <div><span>MỤC TIÊU</span><strong>Thực tập sinh AI Engineer</strong></div>
+            <div><span>KHU VỰC</span><strong>TP. Hồ Chí Minh</strong></div>
+          </div>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#about">SCROLL <span>↓</span></a>
+    </section>
+
+    <section id="about" class="section">
+      <div class="section-heading reveal">
+        <span>01 / ABOUT</span>
+        <h2>Không chỉ học code.<br><em>Tôi học cách tạo ra giá trị.</em></h2>
+      </div>
+
+      <div class="about-grid">
+        <article class="glass about-card reveal">
+          <p>
+            Mình là <strong>Võ Lý Trường Giang</strong>, sinh viên Công nghệ Thông tin tại
+            Trường Đại học Giao thông Vận tải TP.HCM (UTH). Mình đang tập trung học Python,
+            Machine Learning, Deep Learning và từng bước xây dựng các dự án AI thực tế.
+          </p>
+          <div class="info-row"><span>Current focus</span><strong>Python · ML · Deep Learning</strong></div>
+        </article>
+
+        <div class="timeline reveal">
+          <div class="timeline-item">
+            <span>2023</span>
+            <div>
+              <h3>Bắt đầu theo đuổi IT từ lớp 10</h3>
+              <p>Làm quen với lập trình và xác định Công nghệ Thông tin là hướng đi của mình.</p>
+            </div>
+          </div>
+          <div class="timeline-item active">
+            <span>2025</span>
+            <div>
+              <h3>Sinh viên năm hai IT @ UTH</h3>
+              <p>Bắt đầu học tại UTH từ 2025, xây dựng nền tảng với C++, OOP, cơ sở dữ liệu và kiến thức web.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span>NEXT</span>
+            <div>
+              <h3>Xây dựng thêm các dự án AI (RAG, Speech)</h3>
+              <p>Tiếp tục thực hành Machine Learning, Deep Learning và phát triển thêm các dự án AI về RAG và xử lý giọng nói.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="section-heading reveal">
+        <span>02 / TECH STACK</span>
+        <h2>Công nghệ tôi đang<br><em>học và thực hành.</em></h2>
+      </div>
+      <div class="skills-groups">
+        <div class="skill-group reveal">
+          <h3 class="skill-group-title">AI / Data</h3>
+          <div class="skills-grid skills-grid-two">
+            <article class="skill-card glass">
+              <div class="skill-card-head">
+                <div class="skill-icon">PY</div>
+                <span class="skill-level level-learning">Learning</span>
+              </div>
+              <h4>Python</h4>
+              <p>Programming basics &amp; AI learning foundation.</p>
+            </article>
+            <article class="skill-card glass">
+              <div class="skill-card-head">
+                <div class="skill-icon">ML</div>
+                <span class="skill-level level-learning">Learning</span>
+              </div>
+              <h4>Machine Learning</h4>
+              <p>Core ML concepts and model practice.</p>
+            </article>
+            <article class="skill-card glass">
+              <div class="skill-card-head">
+                <div class="skill-icon">DL</div>
+                <span class="skill-level level-learning">Learning</span>
+              </div>
+              <h4>Deep Learning</h4>
+              <p>Neural network fundamentals and practice.</p>
+            </article>
+            <article class="skill-card glass">
+              <div class="skill-card-head">
+                <div class="skill-icon">SQL</div>
+                <span class="skill-level level-project">Used in a project</span>
+              </div>
+              <h4>SQL</h4>
+              <p>Database design &amp; SQL practice (Warehouse Management).</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="skill-group reveal">
+          <h3 class="skill-group-title">Tools</h3>
+          <div class="skills-grid">
+            <article class="skill-card glass">
+              <div class="skill-card-head">
+                <div class="skill-icon">GIT</div>
+                <span class="skill-level level-learning">Learning</span>
+              </div>
+              <h4>Git</h4>
+              <p>Version control and collaboration.</p>
+            </article>
+            <article class="skill-card glass">
+              <div class="skill-card-head">
+                <div class="skill-icon">GH</div>
+                <span class="skill-level level-learning">Learning</span>
+              </div>
+              <h4>GitHub</h4>
+              <p>Code hosting and repository workflow.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-group skill-group-muted reveal">
+        <h3 class="skill-group-title">Also used</h3>
+        <div class="skills-grid skills-grid-compact">
+          <article class="skill-card skill-card-compact glass">
+            <div class="skill-card-head">
+              <div class="skill-icon">C++</div>
+              <span class="skill-level level-comfortable">Comfortable</span>
+            </div>
+            <h4>C++</h4>
+            <p>OOP, algorithms, problem solving.</p>
+          </article>
+          <article class="skill-card skill-card-compact glass">
+            <div class="skill-card-head">
+              <div class="skill-icon">WEB</div>
+              <span class="skill-level level-learning">Learning</span>
+            </div>
+            <h4>HTML / CSS / JS</h4>
+            <p>Semantic structure, responsive UI, basic DOM.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="section-heading reveal">
+        <span>03 / SELECTED WORK</span>
+        <h2>Ba dự án thực hành,<br><em>từng bước tiến thật.</em></h2>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card glass reveal">
+          <div class="project-cover cover-one">
+            <span>01</span>
+            <div class="mini-window">OCEANFLOW<br>CRUISE SYSTEM</div>
+          </div>
+          <div class="project-body">
+            <h3>OceanFlow Cruise Management</h3>
+            <div class="project-details">
+              <div class="project-detail">
+                <span>BÀI TOÁN</span>
+                <p>
+                  Số hóa quy trình vận hành du thuyền và dịch vụ hành khách (tour, lịch trình, hoạt động, đặt chỗ).
+                </p>
+              </div>
+              <div class="project-detail">
+                <span>THỰC HIỆN</span>
+                <p>Project Owner · Full-stack (React Frontend &amp; Flask REST API)</p>
+              </div>
+              <div class="project-detail">
+                <span>CÔNG NGHỆ</span>
+                <div class="project-tags">
+                  <span>JavaScript</span>
+                  <span>Python</span>
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>React</span>
+                  <span>Flask</span>
+                  <span>MySQL</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/gt505115-prog/oceanflow-cruise-management" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card glass reveal">
+          <div class="project-cover cover-two">
+            <span>02</span>
+            <div class="mini-window">RAG-ENV-AUDIO<br>DOCUMENT SEARCH</div>
+          </div>
+          <div class="project-body">
+            <h3>RAG Document Search (rag-env-audio)</h3>
+            <div class="project-details">
+              <div class="project-detail">
+                <span>BÀI TOÁN</span>
+                <p>
+                  Đọc tài liệu PDF sau khi tải lên, chia đoạn văn bản và tìm kiếm nội dung liên quan theo ngữ nghĩa kèm trích dẫn trang.
+                </p>
+              </div>
+              <div class="project-detail">
+                <span>THỰC HIỆN</span>
+                <p>Project Owner · Đang xây dựng theo hướng AI Engineer (PDF parsing, chunking, embedding &amp; vector search)</p>
+              </div>
+              <div class="project-detail">
+                <span>CÔNG NGHỆ</span>
+                <div class="project-tags">
+                  <span>Python</span>
+                  <span>Streamlit</span>
+                  <span>PyPDF</span>
+                  <span>SentenceTransformers</span>
+                  <span>ChromaDB</span>
+                </div>
+              </div>
+            </div>
+            <!-- Private repository: link hidden -->
+          </div>
+        </article>
+
+        <article class="project-card glass reveal">
+          <div class="project-cover cover-three">
+            <span>03</span>
+            <div class="mini-window">WAREHOUSE<br>MANAGEMENT</div>
+          </div>
+          <div class="project-body">
+            <h3>Warehouse Management</h3>
+            <div class="project-details">
+              <div class="project-detail">
+                <span>BÀI TOÁN</span>
+                <p>
+                  Dự án kết thúc học phần Cơ sở dữ liệu, mô phỏng hệ thống quản lý kho gồm
+                  sản phẩm, nhà cung cấp, khách hàng, phiếu nhập, phiếu xuất và dữ liệu tồn kho.
+                </p>
+              </div>
+              <div class="project-detail">
+                <span>THỰC HIỆN</span>
+                <p>Database Design · SQL Practice · Team Assignment</p>
+              </div>
+              <div class="project-detail">
+                <span>CÔNG NGHỆ</span>
+                <div class="project-tags">
+                  <span>SQL</span>
+                  <span>Database</span>
+                  <span>Course Project</span>
+                </div>
+              </div>
+            </div>
+            <!-- Hidden until project URLs are ready:
+            <div class="project-links">
+              <a href="#" target="_blank" rel="noopener">GitHub ↗</a>
+              <a href="#" target="_blank" rel="noopener">Live Demo ↗</a>
+            </div>
+            -->
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="section-heading reveal">
+        <span>04 / CONTACT</span>
+        <h2>Có một ý tưởng thú vị?<br><em>Hãy cùng kết nối.</em></h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <a class="contact-line" href="mailto:gt505115@gmail.com"><span>Email</span><strong>gt505115@gmail.com</strong><i>↗</i></a>
+          <div class="contact-line"><span>Location</span><strong>TP. Hồ Chí Minh</strong><i>⌖</i></div>
+          <!-- Hidden until social links are ready:
+          <div class="social-links">
+            <a href="#" aria-label="Facebook">Fb</a>
+            <a href="#" aria-label="GitHub">Gh</a>
+            <a href="#" aria-label="LinkedIn">In</a>
+          </div>
+          -->
+        </div>
+
+        <form id="contactForm" class="contact-form glass reveal">
+          <div class="field"><label for="name">Tên của bạn</label><input id="name" name="name" type="text" placeholder="Nguyễn Văn A" required></div>
+          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" placeholder="hello@example.com" required></div>
+          <div class="field"><label for="message">Tin nhắn</label><textarea id="message" name="message" rows="5" placeholder="Chúng ta cùng làm một dự án nhé..." required></textarea></div>
+          <button class="btn primary form-submit" type="submit">Send Message <span>↗</span></button>
+          <p id="formStatus" class="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Designed & coded with curiosity.</p>
+    <p>© <span id="year"></span> Võ Lý Trường Giang</p>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+
+  <div id="toast" class="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
