@@ -19,39 +19,39 @@ I'm passionate about building practical projects, understanding how technologies
 
 🛠️ Tech Stack
 
-Programming Languages
+(+) Programming Languages:
 
-Python
+- Python
 
-C++
+- C++
 
-JavaScript
+- JavaScript
 
-Web Development
+- Web Development
 
-HTML5
+- HTML5
 
-CSS3
+- CSS3
 
-JavaScript
+- JavaScript
 
-AI & Data
+- AI & Data
 
-Python
+- Python
 
-Machine Learning fundamentals
+- Machine Learning fundamentals
 
-Deep Learning fundamentals
+- Deep Learning fundamentals
 
-Sentence Transformers
+- Sentence Transformers
 
-ChromaDB
+- ChromaDB
 
-Tools
+- Tools
 
-Git
+- Git
 
-GitHub
+- GitHub
 
 Visual Studio Code
 
