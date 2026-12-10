@@ -59,7 +59,7 @@ Visual Studio Code
 
 1. OceanFlow Cruise Management
 
-A cruise management system designed to support cruise operations and passenger services, including tours, schedules, activities, and reservations.
+- A cruise management system designed to support cruise operations and passenger services, including tours, schedules, activities, and reservations.
 
 My Role: Project Owner – independently developed the project.
 
